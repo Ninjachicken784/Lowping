@@ -1,4 +1,5 @@
 {
   "key.category.lowping.main": "Lowping",
-  "key.lowping.check_latency": "Check server ping"
+  "key.lowping.check_latency": "Check server ping",
+  "key.lowping.toggle_performance": "Toggle AOTV performance mode"
 }
