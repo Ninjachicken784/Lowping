@@ -1,4 +1,4 @@
 {
-  "key.lowping.check_latency": "Check server ping",
-  "key.categories.lowping": "Lowping"
+  "key.category.lowping.main": "Lowping",
+  "key.lowping.check_latency": "Check server ping"
 }
